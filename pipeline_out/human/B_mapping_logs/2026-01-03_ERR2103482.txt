@@ -1,0 +1,13 @@
+File: /scratch/fmorandi/internal/Cheyenne/RNA_mods/RiboMethMLS/pipeline_out/benchmark/00_fastq_human/ERR2103482.fastq.gz
+Name: ERR2103482
+Genome: /scratch/fmorandi/internal/Cheyenne/RNA_mods/rRNA_references_RNAcentral/human2/human2
+Sat Jan  3 10:16:37 EST 2026
+Bowtie2  /software/bowtie2/2.3.5.1/bowtie2-align-s version 2.3.5.1
+16095355 reads; of these:
+  16095355 (100.00%) were unpaired; of these:
+    4179577 (25.97%) aligned 0 times
+    11915778 (74.03%) aligned exactly 1 time
+    0 (0.00%) aligned >1 times
+74.03% overall alignment rate
+[bam_sort_core] merging from 3 files and 1 in-memory blocks...
+Sat Jan  3 10:26:21 EST 2026
